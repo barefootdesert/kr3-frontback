@@ -11,7 +11,7 @@ const { seedProducts } = require("./catalog");
 loadEnvFile(path.resolve(__dirname, "..", ".env"));
 
 const PORT = Number(process.env.PORT || 3000);
-const VAPID_SUBJECT = process.env.VAPID_SUBJECT || "mailto:admin@sneaker-store.local";
+const VAPID_SUBJECT = process.env.VAPID_SUBJECT || "mailto:admin@vintage-sound.local";
 const VAPID_PUBLIC_KEY =
   process.env.VAPID_PUBLIC_KEY ||
   "BOwBFM1T6LhJ7pd4w89fhIsKGeoxtG1beNErIssDpuq8k1oqudsJjgL_lDjboLXQsqBwU0PhPQci1JzoENHdhGA";
@@ -83,17 +83,17 @@ app.post("/api/restock", async (req, res) => {
   }
 
   product.stock += amount;
-  product.badge = product.stock <= 2 ? "Low Stock" : "Restock";
+  product.badge = product.stock <= 2 ? "Last One" : "Restock";
 
   io.emit("stock:update", product);
   createFeedItem(
     "stock",
-    `${product.name} снова в наличии. Добавлено ${amount} шт.`
+    `${product.artist} — ${product.name} снова на полке. Добавлено ${amount} шт.`
   );
 
   await sendPushToAll({
-    title: "Поступление в Sneaker Store",
-    body: `${product.name} снова доступна в каталоге.`,
+    title: "Новое поступление в Vintage Sound",
+    body: `${product.artist} — ${product.name} (${product.format}) снова в каталоге.`,
     url: `/#product-${product.id}`
   });
 
@@ -113,15 +113,16 @@ app.post("/api/reminders", (req, res) => {
     return res.status(400).json({ error: "Valid scheduledFor timestamp is required." });
   }
 
+  const productLabel = `${product.artist} — ${product.name}`;
   const reminder = scheduleReminder({
     productId: product.id,
-    productName: product.name,
+    productName: productLabel,
     scheduledFor
   });
 
   createFeedItem(
     "reminder",
-    `Напоминание для ${product.name} поставлено на ${new Date(scheduledFor).toLocaleString("ru-RU")}.`
+    `Напоминание для «${productLabel}» поставлено на ${new Date(scheduledFor).toLocaleString("ru-RU")}.`
   );
 
   res.status(201).json({
@@ -150,7 +151,7 @@ app.post("/api/snooze", (req, res) => {
 
   createFeedItem(
     "reminder",
-    `Напоминание для ${current.productName} отложено на 5 минут.`
+    `Напоминание «${current.productName}» отложено на 5 минут.`
   );
 
   res.json({
@@ -188,7 +189,7 @@ io.on("connection", socket => {
 });
 
 server.listen(PORT, () => {
-  console.log(`[sneaker-store] ${protocol.toUpperCase()} server started on ${protocol}://localhost:${PORT}`);
+  console.log(`[vintage-sound] ${protocol.toUpperCase()} server started on ${protocol}://localhost:${PORT}`);
 });
 
 function createServerFactory() {
@@ -266,8 +267,8 @@ function scheduleReminder({ id, productId, productName, scheduledFor }) {
     );
 
     await sendPushToAll({
-      title: "Напоминание о релизе",
-      body: `${productName} уже скоро доступна. Открой каталог и проверь карточку модели.`,
+      title: "Напоминание о поступлении",
+      body: `${productName} скоро будет доступен в Vintage Sound. Открой каталог и забронируй копию.`,
       reminderId,
       url: `/#product-${productId}`
     });

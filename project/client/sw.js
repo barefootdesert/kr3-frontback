@@ -1,5 +1,5 @@
-const SHELL_CACHE = "sneaker-store-shell-v1";
-const API_CACHE = "sneaker-store-api-v1";
+const SHELL_CACHE = "vintage-sound-shell-v1";
+const API_CACHE = "vintage-sound-api-v1";
 const SHELL_ASSETS = [
   "/",
   "/index.html",
@@ -93,7 +93,7 @@ self.addEventListener("push", event => {
   };
 
   event.waitUntil(
-    self.registration.showNotification(data.title || "Sneaker Store", options)
+    self.registration.showNotification(data.title || "Vintage Sound", options)
   );
 });
 
@@ -129,13 +129,13 @@ async function networkFirstApi(request) {
 
 function readPushData(event) {
   if (!event.data) {
-    return { title: "Sneaker Store", body: "Новое событие в каталоге." };
+    return { title: "Vintage Sound", body: "Новое событие в каталоге." };
   }
 
   try {
     return event.data.json();
   } catch (_error) {
-    return { title: "Sneaker Store", body: event.data.text() };
+    return { title: "Vintage Sound", body: event.data.text() };
   }
 }
 

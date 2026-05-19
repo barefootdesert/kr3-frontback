@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#121417">
+    <meta name="theme-color" content="#3a2419">
     <meta
       name="description"
-      content="Sneaker Store — PWA-магазин кроссовок с офлайн-режимом, push-уведомлениями и живыми обновлениями."
+      content="Vintage Sound — музыкальный магазин винила, CD, кассет и Blu-ray с офлайн-режимом и push-уведомлениями."
     >
-    <title>Sneaker Store</title>
+    <title>Vintage Sound — музыкальный магазин</title>
     <link rel="manifest" href="/manifest.json">
     <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icons/icon-192.svg">
@@ -21,17 +21,17 @@
     <div class="app-shell">
       <header class="topbar">
         <a href="#top" class="brand-mark">
-          <span class="brand-mark__square">SS</span>
+          <span class="brand-mark__square">VS</span>
           <span>
-            <strong>Sneaker Store</strong>
-            <small>PWA shop</small>
+            <strong>Vintage Sound</strong>
+            <small>Музыкальный магазин · est. 1972</small>
           </span>
         </a>
 
         <nav class="topbar-nav">
           <a href="#catalog">Каталог</a>
           <a href="#reminders">Релизы</a>
-          <a href="#live">Live</a>
+          <a href="#live">Лента</a>
         </nav>
 
         <button id="cart-toggle" class="ghost-button" type="button">
@@ -43,19 +43,20 @@
       <main class="layout" id="top">
         <section class="hero card">
           <div class="hero-copy">
-            <p class="eyebrow">Практики 13-18</p>
-            <h1>Магазин кроссовок с офлайн-режимом, PWA и push-уведомлениями.</h1>
+            <p class="eyebrow">Винил · CD · Кассеты · Blu-ray</p>
+            <h1>Тёплое аналоговое звучание из коллекции Vintage Sound.</h1>
             <p class="hero-text">
-              Проект объединяет Service Worker, Web App Manifest, HTTPS, App Shell,
-              WebSocket и push-уведомления в одном runnable-приложении.
+              Подборка переизданий золотых альбомов на виниле 180 г, кассетах
+              и компакт-дисках. Каталог обновляется в реальном времени, а офлайн-режим
+              сохранит карточки даже на старом радиоприёмнике.
             </p>
 
             <div class="hero-actions">
               <button id="push-toggle" class="primary-button" type="button">
-                Подписаться на push
+                Подписаться на новинки
               </button>
               <button id="demo-restock" class="secondary-button" type="button">
-                Симулировать restock
+                Симулировать поступление
               </button>
             </div>
           </div>
@@ -63,11 +64,11 @@
           <div class="hero-panel">
             <div class="stat-grid">
               <article class="stat-card">
-                <span>Моделей</span>
+                <span>Релизов в каталоге</span>
                 <strong id="stat-total">0</strong>
               </article>
               <article class="stat-card">
-                <span>В наличии</span>
+                <span>На полке</span>
                 <strong id="stat-stock">0</strong>
               </article>
               <article class="stat-card">
@@ -75,7 +76,7 @@
                 <strong id="stat-cart">0</strong>
               </article>
               <article class="stat-card">
-                <span>Ближайший релиз</span>
+                <span>Ближайшее поступление</span>
                 <strong id="stat-release">—</strong>
               </article>
             </div>
@@ -86,15 +87,15 @@
           <div class="toolbar-group">
             <label class="field">
               <span>Поиск</span>
-              <input id="search-input" type="search" placeholder="Например, Nike или Campus">
+              <input id="search-input" type="search" placeholder="Например, Pink Floyd или Thriller">
             </label>
           </div>
 
           <div class="toolbar-group toolbar-group--compact">
             <label class="field">
-              <span>Бренд</span>
+              <span>Формат</span>
               <select id="brand-filter">
-                <option value="all">Все</option>
+                <option value="all">Все носители</option>
               </select>
             </label>
 
@@ -102,9 +103,9 @@
               <span>Наличие</span>
               <select id="stock-filter">
                 <option value="all">Все</option>
-                <option value="in-stock">Есть в наличии</option>
-                <option value="low-stock">Заканчиваются</option>
-                <option value="drop-soon">Скоро релиз</option>
+                <option value="in-stock">Есть на полке</option>
+                <option value="low-stock">Последние экземпляры</option>
+                <option value="drop-soon">Скоро поступит</option>
               </select>
             </label>
           </div>
@@ -115,9 +116,9 @@
             <div class="section-head">
               <div>
                 <p class="eyebrow">Каталог</p>
-                <h2>Актуальные модели</h2>
+                <h2>Свежие поступления</h2>
               </div>
-              <p class="section-note">Живые обновления приходят через Socket.IO.</p>
+              <p class="section-note">Обновления тиражей приходят по Socket.IO в реальном времени.</p>
             </div>
 
             <div id="product-grid" class="product-grid" aria-live="polite">
@@ -132,13 +133,13 @@
               <div class="section-head">
                 <div>
                   <p class="eyebrow">Push</p>
-                  <h2>Напоминание о релизе</h2>
+                  <h2>Напомнить о поступлении</h2>
                 </div>
               </div>
 
               <form id="reminder-form" class="stack-form">
                 <label class="field">
-                  <span>Модель</span>
+                  <span>Релиз</span>
                   <select id="reminder-product" required></select>
                 </label>
 
@@ -176,7 +177,7 @@
               <div class="section-head">
                 <div>
                   <p class="eyebrow">Live feed</p>
-                  <h2>Лента событий</h2>
+                  <h2>Лента магазина</h2>
                 </div>
               </div>
 
@@ -187,6 +188,11 @@
           </aside>
         </section>
       </main>
+
+      <footer class="footer">
+        <span>© Vintage Sound · Музыкальный магазин с 1972 года</span>
+        <span>Винил · CD · Кассеты · Blu-ray</span>
+      </footer>
     </div>
 
     <div id="toast-stack" class="toast-stack" aria-live="assertive"></div>
@@ -195,4 +201,3 @@
     <script src="/app.js"></script>
   </body>
   </html>
-

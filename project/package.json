@@ -1,8 +1,8 @@
 {
-  "name": "sneaker-store-pwa",
+  "name": "vintage-sound-pwa",
   "version": "1.0.0",
   "private": true,
-  "description": "Итоговый PWA-проект магазина кроссовок по практикам 13-18.",
+  "description": "Итоговый PWA-проект музыкального магазина (винил, CD, кассеты, Blu-ray) по практикам 13-18.",
   "type": "commonjs",
   "scripts": {
     "start": "node server/server.js",
@@ -14,4 +14,3 @@
     "web-push": "^3.6.7"
   }
 }
-

@@ -1,11 +1,11 @@
 {
-  "name": "Sneaker Store",
-  "short_name": "Sneakers",
+  "name": "Vintage Sound — музыкальный магазин",
+  "short_name": "Vintage Sound",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f5f0e8",
-  "theme_color": "#121417",
-  "description": "PWA-магазин кроссовок с офлайн-режимом, live-обновлениями и push-уведомлениями.",
+  "background_color": "#f1e3c8",
+  "theme_color": "#3a2419",
+  "description": "PWA-магазин винила, CD, кассет и Blu-ray с офлайн-режимом, live-обновлениями и push-уведомлениями.",
   "scope": "/",
   "icons": [
     {
@@ -22,4 +22,3 @@
     }
   ]
 }
-

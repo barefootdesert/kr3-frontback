@@ -1,87 +1,137 @@
 const FALLBACK_PRODUCTS = [
   {
-    id: "nx-001",
-    brand: "Nike",
-    name: "Air Max Daybreak",
-    price: 14990,
-    stock: 3,
-    badge: "Restock",
-    colorway: "Bone / Clay / Graphite",
-    description: "Городская пара для ежедневной носки с амортизацией и мягким верхом.",
-    releaseDate: "2026-05-02T10:00:00.000Z",
-    tone: "sunset"
+    id: "vn-001",
+    format: "Vinyl",
+    artist: "Pink Floyd",
+    name: "The Dark Side of the Moon",
+    price: 4990,
+    stock: 4,
+    badge: "Reissue",
+    edition: "180 g Audiophile",
+    details: "Pink Floyd — Progressive Rock",
+    description: "Культовый альбом 1973 года, переиздание на тяжелом виниле 180 г с оригинальной обложкой и буклетом.",
+    releaseYear: 1973,
+    releaseDate: "2026-05-08T10:00:00.000Z",
+    tone: "amber"
   },
   {
-    id: "ad-002",
-    brand: "Adidas",
-    name: "Campus Future",
-    price: 12990,
+    id: "cd-002",
+    format: "CD",
+    artist: "Michael Jackson",
+    name: "Thriller",
+    price: 1490,
     stock: 8,
-    badge: "New",
-    colorway: "Cream / Forest",
-    description: "Минималистичная модель в ретро-стиле для повседневного каталога.",
-    releaseDate: "2026-05-09T10:00:00.000Z",
-    tone: "forest"
+    badge: "Classic",
+    edition: "Special Edition Digipak",
+    details: "Michael Jackson — Pop / Soul",
+    description: "Самый продаваемый альбом всех времен. Делюкс-издание с бонус-треками и оригинальным буклетом.",
+    releaseYear: 1982,
+    releaseDate: "2026-05-12T10:00:00.000Z",
+    tone: "burgundy"
   },
   {
-    id: "nb-003",
-    brand: "New Balance",
-    name: "Velocity 9060",
-    price: 17990,
+    id: "ct-003",
+    format: "Cassette",
+    artist: "Nirvana",
+    name: "Nevermind",
+    price: 1290,
     stock: 1,
-    badge: "Low Stock",
-    colorway: "Silver / Mist",
-    description: "Акцентная пара с объемной подошвой и мягкой посадкой.",
+    badge: "Last One",
+    edition: "Anniversary Cassette",
+    details: "Nirvana — Grunge / Alt Rock",
+    description: "Ограниченное переиздание классики гранжа 1991 года на хромовой кассете с матовой обложкой.",
+    releaseYear: 1991,
     releaseDate: "2026-05-16T10:00:00.000Z",
-    tone: "steel"
+    tone: "olive"
   },
   {
-    id: "as-004",
-    brand: "ASICS",
-    name: "Gel Pulse Runner",
-    price: 13990,
+    id: "bd-004",
+    format: "Blu-ray",
+    artist: "Queen",
+    name: "Live at Wembley '86",
+    price: 2790,
     stock: 5,
     badge: "Popular",
-    colorway: "Pearl / Navy",
-    description: "Спортивная модель для длинных прогулок и легких тренировок.",
+    edition: "Restored 4K Transfer",
+    details: "Queen — Rock / Live",
+    description: "Восстановленная запись легендарного концерта на Уэмбли с многоканальным звуком и бонусным фильмом.",
+    releaseYear: 1986,
     releaseDate: "2026-06-01T10:00:00.000Z",
-    tone: "ocean"
+    tone: "sepia"
   },
   {
-    id: "pm-005",
-    brand: "Puma",
-    name: "Street Ignite",
-    price: 11990,
+    id: "vn-005",
+    format: "Vinyl",
+    artist: "Miles Davis",
+    name: "Kind of Blue",
+    price: 4590,
     stock: 0,
     badge: "Drop Soon",
-    colorway: "Black / Ember",
-    description: "Легкая повседневная пара, которая готовится к следующему дропу.",
-    releaseDate: "2026-05-24T18:00:00.000Z",
-    tone: "ember"
+    edition: "Mono Mastering 180 g",
+    details: "Miles Davis — Modal Jazz",
+    description: "Эталон модального джаза 1959 года. Тираж ограничен — ожидается поступление к началу июня.",
+    releaseYear: 1959,
+    releaseDate: "2026-05-26T18:00:00.000Z",
+    tone: "mustard"
   },
   {
-    id: "rb-006",
-    brand: "Reebok",
-    name: "Vector Classic Plus",
-    price: 10990,
-    stock: 4,
-    badge: "Classic",
-    colorway: "White / Coal",
-    description: "Классический силуэт для базовых образов и офлайн-витрины.",
+    id: "ct-006",
+    format: "Cassette",
+    artist: "Fleetwood Mac",
+    name: "Rumours",
+    price: 1190,
+    stock: 6,
+    badge: "Retro",
+    edition: "Classic Tape Reissue",
+    details: "Fleetwood Mac — Soft Rock",
+    description: "Тёплое аналоговое звучание — кассетное переиздание самого популярного альбома группы 1977 года.",
+    releaseYear: 1977,
+    releaseDate: "2026-05-30T10:00:00.000Z",
+    tone: "parchment"
+  },
+  {
+    id: "vn-007",
+    format: "Vinyl",
+    artist: "The Beatles",
+    name: "Abbey Road",
+    price: 5290,
+    stock: 3,
+    badge: "Restock",
+    edition: "Half-Speed Master",
+    details: "The Beatles — Pop / Rock",
+    description: "Половинная скорость мастеринга для максимальной детализации. Обложка с тиснением и оригинальный конверт.",
+    releaseYear: 1969,
+    releaseDate: "2026-06-08T10:00:00.000Z",
+    tone: "amber"
+  },
+  {
+    id: "cd-008",
+    format: "CD",
+    artist: "David Bowie",
+    name: "Hunky Dory",
+    price: 1390,
+    stock: 2,
+    badge: "Low Stock",
+    edition: "Remastered 2015",
+    details: "David Bowie — Art Rock",
+    description: "Четвёртый студийный альбом Боуи. Ремастер 2015 года с улучшенной динамикой и подробным буклетом.",
+    releaseYear: 1971,
     releaseDate: "2026-06-12T10:00:00.000Z",
-    tone: "linen"
+    tone: "burgundy"
   }
 ];
+
+const STORAGE_PREFIX = "vintage-sound";
 
 const state = {
   products: [],
   filters: {
     query: "",
-    brand: "all",
+    format: "all",
     stock: "all"
   },
-  cart: loadJson("sneaker-store-cart", []),
-  reminders: loadJson("sneaker-store-reminders", []),
+  cart: loadJson(`${STORAGE_PREFIX}-cart`, []),
+  reminders: loadJson(`${STORAGE_PREFIX}-reminders`, []),
   registration: null,
   vapidPublicKey: "",
   socket: null
@@ -134,7 +184,7 @@ function bindEvents() {
   });
 
   elements.brandFilter.addEventListener("change", event => {
-    state.filters.brand = event.target.value;
+    state.filters.format = event.target.value;
     renderProducts();
   });
 
@@ -154,7 +204,7 @@ function bindEvents() {
     if (remindButton) {
       elements.reminderProduct.value = remindButton.dataset.quickReminder;
       elements.reminderTime.focus();
-      showToast("Модель подставлена в форму напоминания.");
+      showToast("Релиз подставлен в форму напоминания.");
     }
   });
 
@@ -202,14 +252,14 @@ async function loadProducts() {
     const response = await fetch("/api/products", { cache: "no-store" });
     const data = await response.json();
     state.products = Array.isArray(data.items) ? data.items : FALLBACK_PRODUCTS;
-    saveJson("sneaker-store-products", state.products);
+    saveJson(`${STORAGE_PREFIX}-products`, state.products);
   } catch (error) {
-    const cached = loadJson("sneaker-store-products", FALLBACK_PRODUCTS);
+    const cached = loadJson(`${STORAGE_PREFIX}-products`, FALLBACK_PRODUCTS);
     state.products = cached;
     showToast("Сеть недоступна. Показан офлайн-каталог.", "warning");
   }
 
-  renderBrandOptions();
+  renderFormatOptions();
   renderReminderOptions();
 }
 
@@ -240,7 +290,7 @@ function setupSocket() {
 
   state.socket.on("reminder:fired", reminder => {
     state.reminders = state.reminders.filter(item => item.id !== reminder.id);
-    saveJson("sneaker-store-reminders", state.reminders);
+    saveJson(`${STORAGE_PREFIX}-reminders`, state.reminders);
     renderReminders();
     showToast(`Сработало напоминание: ${reminder.productName}.`, "success");
   });
@@ -263,31 +313,27 @@ function renderProducts() {
 
   elements.productGrid.innerHTML = items
     .map(product => {
-      const initials = product.name
-        .split(" ")
-        .slice(0, 2)
-        .map(part => part[0])
-        .join("")
-        .toUpperCase();
-
       return `
         <article class="product-card" id="product-${product.id}">
           <div class="product-art tone-${product.tone}">
-            <span class="product-badge">${product.badge}</span>
-            <div class="product-art__label">${initials}</div>
+            <span class="product-badge">${escapeHtml(product.badge)}</span>
+            <div class="product-art__label">
+              ${escapeHtml(product.format)}
+              <small>${product.releaseYear || ""}</small>
+            </div>
           </div>
           <div class="product-body">
             <div class="product-meta">
-              <span>${product.brand}</span>
+              <span class="product-artist">${escapeHtml(product.artist || product.format)}</span>
               <strong>${formatPrice(product.price)}</strong>
             </div>
             <div>
-              <h3>${product.name}</h3>
-              <p>${product.colorway}</p>
+              <h3>${escapeHtml(product.name)}</h3>
+              <p class="product-edition">${escapeHtml(product.edition || product.details || "")}</p>
             </div>
-            <p class="product-description">${product.description}</p>
+            <p class="product-description">${escapeHtml(product.description)}</p>
             <div class="product-meta">
-              <span>Релиз: ${formatShortDate(product.releaseDate)}</span>
+              <span>Поступление: ${formatShortDate(product.releaseDate)}</span>
               <span class="stock-pill">${getStockLabel(product.stock)}</span>
             </div>
             <div class="product-actions">
@@ -305,17 +351,17 @@ function renderProducts() {
     .join("");
 }
 
-function renderBrandOptions() {
-  const brands = Array.from(new Set(state.products.map(product => product.brand))).sort();
-  const options = ['<option value="all">Все</option>']
-    .concat(brands.map(brand => `<option value="${brand}">${brand}</option>`))
+function renderFormatOptions() {
+  const formats = Array.from(new Set(state.products.map(product => product.format))).sort();
+  const options = ['<option value="all">Все носители</option>']
+    .concat(formats.map(format => `<option value="${escapeHtml(format)}">${escapeHtml(format)}</option>`))
     .join("");
   elements.brandFilter.innerHTML = options;
 }
 
 function renderReminderOptions() {
   elements.reminderProduct.innerHTML = state.products
-    .map(product => `<option value="${product.id}">${product.brand} — ${product.name}</option>`)
+    .map(product => `<option value="${product.id}">${escapeHtml(product.artist)} — ${escapeHtml(product.name)}</option>`)
     .join("");
 }
 
@@ -341,9 +387,9 @@ function renderCart() {
     .map(item => {
       return `
         <article class="mini-item">
-          <strong>${item.product.name}</strong>
+          <strong>${escapeHtml(item.product.artist)} — ${escapeHtml(item.product.name)}</strong>
           <div class="product-meta">
-            <span>${item.quantity} шт.</span>
+            <span>${escapeHtml(item.product.format)} · ${item.quantity} шт.</span>
             <strong>${formatPrice(item.product.price * item.quantity)}</strong>
           </div>
         </article>
@@ -369,9 +415,10 @@ function renderReminders() {
     .sort((left, right) => left.scheduledFor - right.scheduledFor)
     .map(reminder => {
       const product = state.products.find(item => item.id === reminder.productId);
+      const label = product ? `${product.artist} — ${product.name}` : reminder.productId;
       return `
         <article class="mini-item">
-          <strong>${product ? product.name : reminder.productId}</strong>
+          <strong>${escapeHtml(label)}</strong>
           <time>${formatLongDate(reminder.scheduledFor)}</time>
         </article>
       `;
@@ -380,14 +427,14 @@ function renderReminders() {
 }
 
 function renderStats() {
-  const totalModels = state.products.length;
+  const totalReleases = state.products.length;
   const inStock = state.products.filter(product => product.stock > 0).length;
   const cartItems = state.cart.reduce((sum, item) => sum + item.quantity, 0);
   const nextRelease = state.products
     .map(product => new Date(product.releaseDate))
     .sort((left, right) => left - right)[0];
 
-  elements.statTotal.textContent = String(totalModels);
+  elements.statTotal.textContent = String(totalReleases);
   elements.statStock.textContent = String(inStock);
   elements.statCart.textContent = String(cartItems);
   elements.statRelease.textContent = nextRelease ? formatShortDate(nextRelease.toISOString()) : "—";
@@ -395,12 +442,11 @@ function renderStats() {
 
 function getFilteredProducts() {
   return state.products.filter(product => {
-    const matchesQuery =
-      !state.filters.query ||
-      `${product.brand} ${product.name} ${product.colorway}`.toLowerCase().includes(state.filters.query);
+    const haystack = `${product.format} ${product.artist} ${product.name} ${product.details || ""} ${product.edition || ""}`.toLowerCase();
+    const matchesQuery = !state.filters.query || haystack.includes(state.filters.query);
 
-    const matchesBrand =
-      state.filters.brand === "all" || product.brand === state.filters.brand;
+    const matchesFormat =
+      state.filters.format === "all" || product.format === state.filters.format;
 
     const matchesStock =
       state.filters.stock === "all" ||
@@ -408,7 +454,7 @@ function getFilteredProducts() {
       (state.filters.stock === "low-stock" && product.stock > 0 && product.stock <= 2) ||
       (state.filters.stock === "drop-soon" && product.stock === 0);
 
-    return matchesQuery && matchesBrand && matchesStock;
+    return matchesQuery && matchesFormat && matchesStock;
   });
 }
 
@@ -427,10 +473,10 @@ function addToCart(productId) {
     state.cart.push({ productId, quantity: 1 });
   }
 
-  saveJson("sneaker-store-cart", state.cart);
+  saveJson(`${STORAGE_PREFIX}-cart`, state.cart);
   renderCart();
   renderStats();
-  showToast(`${product.name} добавлена в корзину.`, "success");
+  showToast(`${product.artist} — ${product.name} добавлен в корзину.`, "success");
 }
 
 async function handleReminderSubmit(event) {
@@ -459,7 +505,7 @@ async function handleReminderSubmit(event) {
 
     const data = await response.json();
     state.reminders.push({ id: data.reminderId, productId, scheduledFor: data.scheduledFor });
-    saveJson("sneaker-store-reminders", state.reminders);
+    saveJson(`${STORAGE_PREFIX}-reminders`, state.reminders);
     renderReminders();
     showToast("Напоминание сохранено.", "success");
   } catch (error) {
@@ -547,7 +593,7 @@ async function updatePushButtonLabel() {
 
   const subscription = await state.registration.pushManager.getSubscription();
   elements.pushToggle.disabled = false;
-  elements.pushToggle.textContent = subscription ? "Отключить push" : "Подписаться на push";
+  elements.pushToggle.textContent = subscription ? "Отписаться от новинок" : "Подписаться на новинки";
 }
 
 async function simulateRestock() {
@@ -575,7 +621,7 @@ async function simulateRestock() {
     }
   } catch (error) {
     console.error(error);
-    showToast("Не удалось отправить restock на сервер.", "warning");
+    showToast("Не удалось отправить поступление на сервер.", "warning");
   }
 }
 
@@ -625,19 +671,19 @@ function updateNetworkBanner() {
   }
 
   elements.networkBanner.hidden = false;
-  elements.networkBanner.textContent = "Офлайн-режим включен. Показаны кэшированные данные.";
+  elements.networkBanner.textContent = "Офлайн-режим: показаны кэшированные релизы.";
 }
 
 function getStockLabel(stock) {
   if (stock === 0) {
-    return "Скоро релиз";
+    return "Скоро поступит";
   }
 
   if (stock <= 2) {
-    return `Мало: ${stock}`;
+    return `Осталось: ${stock}`;
   }
 
-  return `В наличии: ${stock}`;
+  return `На полке: ${stock}`;
 }
 
 function formatPrice(value) {
@@ -690,11 +736,11 @@ function saveJson(key, value) {
 function pruneExpiredReminders() {
   const now = Date.now();
   state.reminders = state.reminders.filter(reminder => reminder.scheduledFor > now - 5 * 60 * 1000);
-  saveJson("sneaker-store-reminders", state.reminders);
+  saveJson(`${STORAGE_PREFIX}-reminders`, state.reminders);
 }
 
 function escapeHtml(value) {
-  return String(value)
+  return String(value == null ? "" : value)
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")

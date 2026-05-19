@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a2419" />
+      <stop offset="100%" stop-color="#1a0e07" />
+    </linearGradient>
+    <radialGradient id="label" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8742f" />
+      <stop offset="100%" stop-color="#7c2e10" />
+    </radialGradient>
+  </defs>
+  <rect width="192" height="192" rx="40" fill="url(#bg)" />
+  <circle cx="96" cy="96" r="74" fill="#0f0703" stroke="#2a160d" stroke-width="2" />
+  <g fill="none" stroke="rgba(245,230,198,0.07)" stroke-width="1.4">
+    <circle cx="96" cy="96" r="68" />
+    <circle cx="96" cy="96" r="60" />
+    <circle cx="96" cy="96" r="52" />
+    <circle cx="96" cy="96" r="44" />
+    <circle cx="96" cy="96" r="36" />
+  </g>
+  <circle cx="96" cy="96" r="28" fill="url(#label)" stroke="#3a2419" stroke-width="1" />
+  <circle cx="96" cy="96" r="3" fill="#f5e6c6" />
+  <text x="96" y="103" text-anchor="middle" fill="#f5e6c6" font-size="18" font-family="Georgia, serif" font-weight="700" letter-spacing="2">VS</text>
+</svg>

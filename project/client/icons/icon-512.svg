@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a2419" />
+      <stop offset="100%" stop-color="#1a0e07" />
+    </linearGradient>
+    <radialGradient id="label" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c8742f" />
+      <stop offset="100%" stop-color="#7c2e10" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="200" fill="#0f0703" stroke="#2a160d" stroke-width="4" />
+  <g fill="none" stroke="rgba(245,230,198,0.07)" stroke-width="2.6">
+    <circle cx="256" cy="256" r="184" />
+    <circle cx="256" cy="256" r="164" />
+    <circle cx="256" cy="256" r="144" />
+    <circle cx="256" cy="256" r="124" />
+    <circle cx="256" cy="256" r="104" />
+    <circle cx="256" cy="256" r="84" />
+  </g>
+  <circle cx="256" cy="256" r="76" fill="url(#label)" stroke="#3a2419" stroke-width="3" />
+  <circle cx="256" cy="256" r="8" fill="#f5e6c6" />
+  <text x="256" y="274" text-anchor="middle" fill="#f5e6c6" font-size="52" font-family="Georgia, serif" font-weight="700" letter-spacing="6">VS</text>
+</svg>

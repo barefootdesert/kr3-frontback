@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Offline | Vintage Sound</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(circle at 20% 10%, rgba(192, 138, 42, 0.35), transparent 35%),
+          radial-gradient(circle at 80% 90%, rgba(124, 46, 16, 0.45), transparent 35%),
+          linear-gradient(135deg, #3a2419, #1a0e07);
+        color: #f5e6c6;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+
+      article {
+        max-width: 480px;
+        padding: 34px 32px;
+        border-radius: 22px;
+        background: rgba(252, 244, 224, 0.08);
+        border: 1px solid rgba(252, 244, 224, 0.2);
+        box-shadow: 0 28px 48px rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(14px);
+        position: relative;
+      }
+
+      article::before {
+        content: "";
+        position: absolute;
+        inset: 8px;
+        border: 1px dashed rgba(252, 244, 224, 0.28);
+        border-radius: 16px;
+        pointer-events: none;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(178, 85, 36, 0.32);
+        border: 1px solid rgba(252, 244, 224, 0.28);
+        color: #f5e6c6;
+        font-family: "Courier New", monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        font-size: 0.72rem;
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 2.4rem;
+        line-height: 1.1;
+      }
+
+      p {
+        color: rgba(245, 230, 198, 0.86);
+        line-height: 1.55;
+      }
+
+      a {
+        color: #f5e6c6;
+        border-bottom: 1px dashed rgba(245, 230, 198, 0.5);
+      }
+    </style>
+  </head>
+  <body>
+    <article>
+      <span class="badge">Vintage Sound · Offline</span>
+      <h1>Иголка соскользнула с пластинки</h1>
+      <p>Связь с сервером временно потеряна, но App Shell и часть каталога уже сохранены в кэше.</p>
+      <p>Поставь чайник, переверни сторону B и попробуй <a href="/">вернуться в магазин</a>.</p>
+    </article>
+  </body>
+  </html>
